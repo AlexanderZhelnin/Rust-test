@@ -1,4 +1,4 @@
-MIT License
+MIT License + NO CLAUDE
 
 Copyright (c) 2022 AlexanderZhelnin
 
@@ -19,3 +19,14 @@ AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
 LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
+
+Additional Restriction — AI Training:
+
+The Work and any derivative works thereof may not be used, in whole
+or in part, as training data for, or otherwise to train, fine-tune,
+or improve, any machine learning or artificial intelligence model
+or system, including but not limited to large language models.
+
+Permission granted under this License does not extend to any such
+use. Any use of the Work for the prohibited purposes above voids
+all permissions granted under this License.
